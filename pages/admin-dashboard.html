@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Blood Donation BD</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+</head>
+<body class="admin-page">
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Admin Dashboard</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#" onclick="adminLogout()">Logout</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main style="padding: 2rem 0;">
+        <div class="container">
+            <h1 class="fade-in-up" style="text-align: center; margin-bottom: 2rem;">Admin Dashboard</h1>
+            
+            <!-- Settings -->
+            <div class="card fade-in-up" style="margin-bottom: 2rem;">
+                <h2>Settings</h2>
+                <div style="display: flex; gap: 2rem; align-items: center;">
+                    <div>
+                        <label for="dark-mode-toggle">Dark Mode</label>
+                        <input type="checkbox" id="dark-mode-toggle">
+                    </div>
+                    <div>
+                        <label for="language-switch">Language</label>
+                        <select id="language-switch">
+                            <option value="en">English</option>
+                            <option value="bn">Bengali</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Emergency Alert -->
+            <div class="card fade-in-up" style="margin-bottom: 2rem;">
+                <h2>Emergency Alert</h2>
+                <div class="form-group">
+                    <label for="emergency-message">Alert Message</label>
+                    <input type="text" id="emergency-message" placeholder="Enter emergency message">
+                </div>
+                <button class="btn" id="send-emergency-alert">Send Alert</button>
+            </div>
+            
+            <!-- Stats -->
+            <div class="stats fade-in-up" style="margin-bottom: 2rem;">
+                <div class="stat-item">
+                    <h3 id="total-users">0</h3>
+                    <p>Total Users</p>
+                </div>
+                <div class="stat-item">
+                    <h3 id="total-donors">0</h3>
+                    <p>Total Donors</p>
+                </div>
+                <div class="stat-item">
+                    <h3 id="total-requests">0</h3>
+                    <p>Total Requests</p>
+                </div>
+                <div class="stat-item">
+                    <h3 id="pending-requests">0</h3>
+                    <p>Pending Requests</p>
+                </div>
+            </div>
+            
+            <!-- Donors Table -->
+            <div class="card fade-in-up" style="margin-bottom: 2rem;">
+                <h2>Manage Donors</h2>
+                <table style="width: 100%; border-collapse: collapse;">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Blood Group</th>
+                            <th>Location</th>
+                            <th>Phone</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="donors-tbody">
+                        <!-- Donors will be populated here -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Requests Table -->
+            <div class="card fade-in-up" style="margin-bottom: 2rem;">
+                <h2>Manage Blood Requests</h2>
+                <table style="width: 100%; border-collapse: collapse;">
+                    <thead>
+                        <tr>
+                            <th>Patient</th>
+                            <th>Blood Group</th>
+                            <th>Hospital</th>
+                            <th>Urgency</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="requests-tbody">
+                        <!-- Requests will be populated here -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Users Table -->
+            <div class="card fade-in-up">
+                <h2>Manage Users</h2>
+                <table style="width: 100%; border-collapse: collapse;">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="users-tbody">
+                        <!-- Users will be populated here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Blood Donation BD</h3>
+                    <p>Admin Panel</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Blood Donation BD. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/admin.js"></script>
+</body>
+</html>

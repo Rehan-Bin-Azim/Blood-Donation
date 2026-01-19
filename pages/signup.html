@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Blood Donation BD</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Blood Donation BD</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="find-blood.html">Find Blood</a></li>
+                    <li><a href="request-blood.html">Request Blood</a></li>
+                    <li><a href="awareness.html">Awareness</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="admin-login.html">Admin</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main style="padding: 4rem 0;">
+        <div class="container">
+            <h1 class="fade-in-up" style="text-align: center; margin-bottom: 2rem;">Join Blood Donation BD</h1>
+            
+            <div class="card fade-in-up" style="max-width: 500px; margin: 0 auto;">
+                <h2>Sign Up</h2>
+                <form id="signup-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="blood-group">Blood Group</label>
+                        <select id="blood-group" name="bloodGroup" required>
+                            <option value="">Select Blood Group</option>
+                            <option value="A+">A+</option>
+                            <option value="A-">A-</option>
+                            <option value="B+">B+</option>
+                            <option value="B-">B-</option>
+                            <option value="AB+">AB+</option>
+                            <option value="AB-">AB-</option>
+                            <option value="O+">O+</option>
+                            <option value="O-">O-</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="location">Location/District</label>
+                        <input type="text" id="location" name="location" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <input type="password" id="confirm-password" name="confirmPassword" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="is-donor" name="isDonor"> Register as Blood Donor
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn" style="width: 100%;">Sign Up</button>
+                </form>
+                
+                <p style="text-align: center; margin-top: 1rem;">
+                    Already have an account? <a href="login.html">Login here</a>
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Blood Donation BD</h3>
+                    <p>Connecting donors with those in need across Bangladesh. Every drop counts in saving lives.</p>
+                    <div class="footer-cta">
+                        <a href="pages/signup.html" class="btn btn-secondary">Become a Donor</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Emergency Contacts</h3>
+                    <div class="emergency-info">
+                        <p><strong>Red Cross Hotline:</strong><br><a href="tel:16263" class="emergency-link">16263</a></p>
+                        <p><strong>Ambulance:</strong><br><a href="tel:199" class="emergency-link">199</a></p>
+                        <p><strong>Fire Service:</strong><br><a href="tel:999" class="emergency-link">999</a></p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="pages/find-blood.html">Find Blood Donors</a></li>
+                        <li><a href="pages/request-blood.html">Request Blood</a></li>
+                        <li><a href="pages/signup.html">Register as Donor</a></li>
+                        <li><a href="pages/login.html">Donor Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Information</h3>
+                    <ul>
+                        <li><a href="pages/about.html">About Us</a></li>
+                        <li><a href="pages/awareness.html">Donation Facts</a></li>
+                        <li><a href="pages/contact.html">Contact Us</a></li>
+                        <li><a href="pages/admin-login.html">Admin Access</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <p>Follow us for updates on blood donation drives and emergency alerts.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook" class="social-icon facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="social-icon twitter">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="social-icon instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12.017 0C8.396 0 7.966.021 6.677.072 5.39.124 4.587.26 3.94.477c-.71.226-1.315.536-1.92.942C1.315.926.71 1.236 0 1.462.26 2.11.124 2.913.072 4.2.021 5.49 0 5.92 0 9.54s.021 4.144.072 5.433c.052 1.289.188 2.092.405 2.739.226.71.536 1.315.942 1.92.406.605 1.016.915 1.726 1.141.647.217 1.45.353 2.739.405 1.289.052 1.719.072 5.34.072s4.051-.02 5.34-.072c1.289-.052 2.092-.188 2.739-.405.71-.226 1.315-.536 1.92-.942.605-.406.915-1.016 1.141-1.726.217-.647.353-1.45.405-2.739.052-1.289.072-1.719.072-5.34s-.02-4.051-.072-5.34c-.052-1.289-.188-2.092-.405-2.739-.226-.71-.536-1.315-.942-1.92C22.685.536 22.08.226 21.37 0 .71-.226 20.907-.362 19.618-.414 18.329-.466 17.899-.487 14.278-.487zM12.017 2.182c3.532 0 3.957.014 5.356.066 1.303.048 2.011.219 2.49.365.528.161.908.353 1.302.747.394.394.586.774.747 1.302.146.479.317 1.187.365 2.49.052 1.399.066 1.824.066 5.356s-.014 3.957-.066 5.356c-.048 1.303-.219 2.011-.365 2.49-.161.528-.353.908-.747 1.302-.394.394-.774.586-1.302.747-.479.146-1.187.317-2.49.365-1.399.052-1.824.066-5.356.066s-3.957-.014-5.356-.066c-1.303-.048-2.011-.219-2.49-.365-.528-.161-.908-.353-1.302-.747-.394-.394-.586-.774-.747-1.302-.146-.479-.317-1.187-.365-2.49-.052-1.399-.066-1.824-.066-5.356s.014-3.957.066-5.356c.048-1.303.219-2.011.365-2.49.161-.528.353-.908.747-1.302.394-.394.774-.586 1.302-.747.479-.146 1.187-.317 2.49-.365 1.399-.052 1.824-.066 5.356-.066zm0 3.635a6.382 6.382 0 100 12.764 6.382 6.382 0 000-12.764zm0 2.182a4.2 4.2 0 110 8.4 4.2 4.2 0 010-8.4zm6.406-3.845a1.44 1.44 0 11-2.88 0 1.44 1.44 0 012.88 0z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="YouTube" class="social-icon youtube">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="newsletter">
+                        <p><strong>Stay Informed</strong></p>
+                        <div class="newsletter-form">
+                            <input type="email" placeholder="Your email" aria-label="Email for newsletter">
+                            <button type="submit" class="btn btn-small">Subscribe</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2023 Blood Donation BD. All rights reserved.</p>
+                    <div class="footer-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script>
+        document.getElementById('signup-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const password = formData.get('password');
+            const confirmPassword = formData.get('confirmPassword');
+            
+            if (password !== confirmPassword) {
+                showAlert('Passwords do not match', 'error');
+                return;
+            }
+            
+            // Check if email already exists
+            const users = Storage.get(DATA_KEYS.USERS);
+            const existingUser = users.find(u => u.email === formData.get('email'));
+            if (existingUser) {
+                showAlert('Email already registered', 'error');
+                return;
+            }
+            
+            const user = {
+                id: Date.now(),
+                name: formData.get('name'),
+                email: formData.get('email'),
+                phone: formData.get('phone'),
+                bloodGroup: formData.get('bloodGroup'),
+                location: formData.get('location'),
+                password: password, // In real app, hash this
+                isDonor: formData.get('isDonor') === 'on',
+                dateRegistered: new Date().toISOString()
+            };
+            
+            users.push(user);
+            Storage.set(DATA_KEYS.USERS, users);
+            
+            if (user.isDonor) {
+                const donors = Storage.get(DATA_KEYS.DONORS);
+                donors.push({
+                    id: user.id,
+                    name: user.name,
+                    bloodGroup: user.bloodGroup,
+                    location: user.location,
+                    phone: user.phone,
+                    email: user.email
+                });
+                Storage.set(DATA_KEYS.DONORS, donors);
+            }
+            
+            showAlert('Registration successful! Please login.', 'success');
+            setTimeout(() => {
+                window.location.href = 'login.html';
+            }, 2000);
+        });
+    </script>
+</body>
+</html>
